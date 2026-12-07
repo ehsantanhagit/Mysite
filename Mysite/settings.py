@@ -124,7 +124,6 @@ MEDIA_ROOT = BASE_DIR / 'media'
 
 STATICFILES_DIRS = [
     BASE_DIR / 'static',
-    '/var/www/static/',
 ]
 
 # Default primary key field type
