@@ -8,8 +8,7 @@ app_name = 'website'
 
 
 urlpatterns = [
-    path('',index_viewe,name='index'),
-    path('about',about_viewe,name='about'),
-    path('contact',contact_viewe,name='contact'),
-    path('test',test_viewe,name='test'),
+    path('',index_view,name='index'),
+    path('about',about_view,name='about'),
+    path('contact',contact_view,name='contact'),
 ]
