@@ -3686,6 +3686,7 @@ body.mobile-nav-active #mobile-nav-toggle {
 
 .widget-wrap .ads-widget img {
   width: 100%;
+  max-width: 100px;
 
 }
 
