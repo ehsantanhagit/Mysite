@@ -1,7 +1,9 @@
-from django.contrib import sitemap
+from django.contrib.sitemaps import Sitemap
 from django.urls import reverse
 
-class StaticViewSitemap(sitemap,sitemap):
+from blog import sitemap
+
+class StaticViewSitemap(Sitemap):
     priority = 0.5
     changefreq = 'daily'
 

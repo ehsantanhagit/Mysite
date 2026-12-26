@@ -3,7 +3,7 @@ from blog.models import Post
 
 
 class BlogSitemap(Sitemap):
-    changefreq = "Weekly"
+    changefreq = "weekly"
     priority = 0.5
 
     def items(self):
