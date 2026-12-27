@@ -3,6 +3,7 @@ from django.contrib.auth.models import User
 from django.urls  import reverse
 from taggit.managers import TaggableManager
 
+
 # Create your models here.
 
 class Category(models.Model):
@@ -36,5 +37,21 @@ class Post(models.Model):
     def snippets (self):
         return self.content[:100] + "...."
 
-def get_absolute_url(self):
-    return reverse('blog:single',kwargs={'pid':self.id})
+    def get_absolute_url(self):
+        return reverse('blog:single',kwargs={'pid':self.id})
+
+class Comment(models.Model):   
+    post = models.ForeignKey(Post,on_delete=models.CASCADE)
+    name = models.CharField(max_length=100)
+    email = models.EmailField()
+    massage = models.TextField()
+    subject = models.TextField()
+    created_date = models.DateTimeField(auto_now_add=True)
+    updated_date = models.DateTimeField(auto_now=True)
+    approved = models.BooleanField(default=False)
+
+    class Meta:
+        ordering = ['-created_date']
+
+    def __str__(self):
+        return self.name

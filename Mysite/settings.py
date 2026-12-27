@@ -39,6 +39,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'multi_captcha_admin',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.sites',
@@ -53,12 +54,17 @@ INSTALLED_APPS = [
     'robots',
     'website',
     'taggit',
+    'captcha',
     'django_summernote', 
     'blog',
 ]
 #summernote configs
 SUMMERNOTE_THEME = 'bs4'
 
+#captcha admin settings
+MULTI_CAPTCHA_ADMIN = {
+    'engine': 'simple-captcha',
+}
 
 
 MIDDLEWARE = [
